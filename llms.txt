@@ -9,7 +9,7 @@ Each location can use its own local time zone and configure its workflows. The m
 - [OrchardRMS](https://www.orchardrms.ca/): OrchardRMS is Canadian retail management software for point of sale, inventory, customers and multi-location operations, with tools for specialty retailers.
 - [Our Story](https://www.orchardrms.ca/our-story.html): How OrchardRMS began, evolved through years of store use, and was rebuilt.
 - [Retail POS and Inventory Software](https://www.orchardrms.ca/solutions/retail.html): Run retail checkout, inventory, returns and layaways in OrchardRMS. Offer printed or emailed receipts and reconcile the till by payment method.
-- [Pawn Shop Software and Loan Management](https://www.orchardrms.ca/solutions/pawn.html): Manage pawn loans, renewals, redemptions and principal changes. Configure rates, terms and contracts, and offer online holdovers through the customer portal.
+- [Pawn Shop Software and Loan Management](https://www.orchardrms.ca/solutions/pawn.html): Manage pawn loans, rates and contracts in OrchardRMS. Use its APIs to offer loan access and eligible online extensions on your own website.
 - [Consignment Shop POS and Payout Software](https://www.orchardrms.ca/solutions/consignment.html): Track consigned inventory, calculate commissions at checkout, and see what each consignor is owed with OrchardRMS consignment software.
 - [Thrift Store POS and Donation Inventory](https://www.orchardrms.ca/solutions/thrift.html): Price and sell donated goods with OrchardRMS thrift store software. Track zero-cost inventory through checkout and see how sales perform by category.
 - [Buy and Sell Software for Secondhand Stores](https://www.orchardrms.ca/solutions/buy-sell.html): Buy used merchandise from the public, record payouts, track secondhand inventory and resell through the OrchardRMS retail checkout.
@@ -17,7 +17,7 @@ Each location can use its own local time zone and configure its workflows. The m
 
 ## Availability
 
-- Pawn customers can view due dates and make eligible holdover payments when a store enables online payments. Due-date email reminders are planned.
+- Retailers can use OrchardRMS APIs to show pawn loan due dates on websites they control and offer eligible extensions through their own payment provider. Due-date email reminders are planned.
 - Retail checkout supports emailed receipts. Thrift donation intake and donor acknowledgement receipts are planned.
 - Service work orders and the website scheduling API are in development or planned, as detailed on the Service page.
 
