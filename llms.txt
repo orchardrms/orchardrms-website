@@ -1,13 +1,14 @@
-# OrchardRMS Version 3
+# OrchardRMS
 
-> OrchardRMS v3 is a configurable Canadian retail management system for checkout, inventory, customer records, reporting and multi-location operations. OrchardWorks is the desktop shell.
+> OrchardRMS is a configurable Canadian retail management system for checkout, inventory, customer records, reporting and multi-location operations. OrchardWorks is the desktop platform that hosts OrchardRMS.
 
 Each location can use its own local time zone and configure its workflows. The multilingual OrchardRMS Agent answers how-to questions throughout the application. OrchardRMS APIs let companies use their inventory, item details and store information on websites they control.
 
 ## Pages
 
-- [OrchardRMS v3](https://www.orchardrms.ca/): OrchardRMS v3 is Canadian retail management software for point of sale, inventory, customers and multi-location operations, with tools for specialty retailers.
-- [Retail POS and Inventory Software](https://www.orchardrms.ca/solutions/retail.html): Run retail checkout, inventory, returns and layaways in OrchardRMS v3. Offer printed or emailed receipts and reconcile the till by payment method.
+- [OrchardRMS](https://www.orchardrms.ca/): OrchardRMS is Canadian retail management software for point of sale, inventory, customers and multi-location operations, with tools for specialty retailers.
+- [Our Story](https://www.orchardrms.ca/our-story.html): How OrchardRMS began, evolved through years of store use, and was rebuilt.
+- [Retail POS and Inventory Software](https://www.orchardrms.ca/solutions/retail.html): Run retail checkout, inventory, returns and layaways in OrchardRMS. Offer printed or emailed receipts and reconcile the till by payment method.
 - [Pawn Shop Software and Loan Management](https://www.orchardrms.ca/solutions/pawn.html): Manage pawn loans, renewals, redemptions and principal changes. Configure rates, terms and contracts, and offer online holdovers through the customer portal.
 - [Consignment Shop POS and Payout Software](https://www.orchardrms.ca/solutions/consignment.html): Track consigned inventory, calculate commissions at checkout, and see what each consignor is owed with OrchardRMS consignment software.
 - [Thrift Store POS and Donation Inventory](https://www.orchardrms.ca/solutions/thrift.html): Price and sell donated goods with OrchardRMS thrift store software. Track zero-cost inventory through checkout and see how sales perform by category.

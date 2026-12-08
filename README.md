@@ -1,14 +1,14 @@
-# OrchardWorks and OrchardRMS v3 marketing website
+# OrchardWorks and OrchardRMS marketing website
 
 Open `index.html` in a browser to preview the local website. Open a solution through its homepage card or directly from `solutions/`. Refresh the browser after saving edits. No installation or local server is required.
 
-- `index.html` contains the homepage and the editable retail checkout illustration.
+- `index.html` contains the homepage and the Retail Dashboard preview.
 - `solutions/` contains six standalone industry pages.
 - `assets/css/site.css` controls layout, typography and colours.
 - `assets/js/site.js` handles mobile navigation.
 - `assets/images/` and `assets/icons/` contain local brand assets. Industry icons are inline in the HTML.
 
-The checkout illustration uses a fictional walk-in transaction. The provided cart screenshots were references for layout and were excluded from the site assets.
+The Retail Dashboard preview is based on a product screenshot and uses fictional company, location, employee and serial details.
 
 ## Search and production hosting
 
